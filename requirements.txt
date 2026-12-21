@@ -1,0 +1,17 @@
+Установить(если нету):
+npm install axios zustand react-router-dom express cors
+Перейти в session-app:
+cd C:\Users\usenbaevas24\Desktop\REACT\session-app
+Запуск:
+node mock-server.js
+Вывод должен быть: Mock server on http://localhost:3001
+
+
+Открываем второй терминал и переходим также в session-app:
+cd C:\Users\usenbaevas24\Desktop\REACT\session-app
+Запуск:
+npm run dev
+Вывод:
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
